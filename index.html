@@ -9,7 +9,11 @@
 <body class="bg-amber-50 text-stone-800">
   <header class="p-4 flex flex-wrap items-center justify-between gap-3">
   <span class="text-xl font-bold">Chai & Chapters</span>
-  <nav class="flex gap-4">
+
+  <button id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"
+    class="md:hidden rounded border border-amber-800 px-3 py-1">Menu</button>
+
+  <nav id="nav-links" class="hidden w-full flex-col gap-3 md:flex md:w-auto md:flex-row">
     <a href="#about">About</a>
     <a href="#menu">Menu</a>
     <a href="#visit">Visit</a>
@@ -23,5 +27,15 @@
       <a href="#menu" class="inline-block mt-8 rounded-lg bg-amber-800 px-6 py-3 text-white">View menu</a>
     </section>
   </main>
+  <script>
+  const button = document.getElementById('menu-btn');
+  const links = document.getElementById('nav-links');
+
+  button.addEventListener('click', () => {
+    const isHidden = links.classList.toggle('hidden');
+    links.classList.toggle('flex', !isHidden);
+    button.setAttribute('aria-expanded', String(!isHidden));
+  });
+</script>
 </body>
 </html>
