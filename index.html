@@ -22,15 +22,19 @@
     <a href="#visit">Visit</a>
   </nav>
     <style>
-  a:focus-visible, button:focus-visible {
-    outline: 3px solid #d97706;
-    outline-offset: 3px;
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+      h1, h2 { font-family: 'Playfair Display', serif; }
+      #menu-list li { border-top: 4px solid #92400e; transition: transform 0.2s; }
+      #menu-list li:hover { transform: translateY(-4px); }
+      a:focus-visible, button:focus-visible {
+      outline: 3px solid #d97706;
+      outline-offset: 3px;
   }
 </style>
 </header>
 
   <main>
-    <section class="px-6 py-20 text-center">
+    <section class="bg-linear-to-b from-amber-200 to-amber-50 px-6 py-24 text-center">
       <h1 class="text-4xl md:text-6xl font-bold">Sip slowly. Read longer.</h1>
       <p class="mt-4">A book cafe in Kothrud, Pune</p>
       <a href="#menu" class="inline-block mt-8 rounded-lg bg-amber-800 px-6 py-3 text-white">View menu</a>
